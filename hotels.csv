@@ -1,0 +1,19 @@
+id,name,location,price,rating,amenities,review
+1,Cinnamon Grand,Colombo,150,4.5,Pool Gym WiFi,"Great service and clean rooms"
+2,Jetwing Blue,Negombo,120,4.3,Beach Pool Spa,"Beautiful beach view and friendly staff"
+3,Heritance Kandalama,Dambulla,180,4.8,Pool Nature View,"Amazing architecture and peaceful atmosphere"
+4,Amari Galle,Galle,110,4.2,Beach Pool WiFi,"Good location but slow WiFi"
+5,Araliya Green Hills,Nuwara Eliya,95,4.0,Garden WiFi,"Nice view but rooms were small"
+6,Shangri-La Colombo,Colombo,200,4.7,Pool Spa Gym,"Luxury stay and excellent service"
+7,Hotel Sigiriya,Sigiriya,90,4.1,Pool Nature,"Great view of Sigiriya rock"
+8,Marino Beach Hotel,Colombo,130,4.4,Beach Pool Gym,"Nice rooftop pool and clean rooms"
+9,Hikka Tranz,Hikkaduwa,100,4.2,Beach Pool,"Good beach access but crowded"
+10,The Fortress,Koggala,170,4.6,Beach Spa Pool,"Very relaxing and romantic stay"
+sia = SentimentIntensityAnalyzer()
+
+def calculate_sentiment(review):
+    score = sia.polarity_scores(review)
+    return score['compound']
+
+# Create sentiment column
+hotels["sentiment"] = hotels["review"].apply(calculate_sentiment)

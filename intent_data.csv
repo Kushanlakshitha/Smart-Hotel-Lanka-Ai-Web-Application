@@ -1,0 +1,87 @@
+text,label
+find hotel in colombo,search
+show hotels in galle,search
+i need a cheap hotel in ella,search
+recommend hotel in kandy,search
+find luxury hotel in colombo,search
+show budget hotels in negombo,search
+any hotels in nuwara eliya,search
+suggest hotel in yala,search
+book a hotel,booking
+i want to book a room,booking
+make a reservation,booking
+reserve a hotel for me,booking
+i need to confirm my booking,booking
+cancel my booking,cancel
+i want to cancel my reservation,cancel
+delete my booking,cancel
+remove my hotel reservation,cancel
+show my bookings,view_booking
+view my reservations,view_booking
+check my hotel bookings,view_booking
+see my past reservations,view_booking
+what hotels are available in colombo,search
+find affordable hotel in galle,search
+cheap hotels in ella,search
+best hotel in colombo,search
+five star hotel in colombo,search
+book cinnamon grand,booking
+reserve marino beach hotel,booking
+cancel hotel in galle,cancel
+cancel reservation in ella,cancel
+show reservation details,view_booking
+check my booking history,view_booking
+show my bookings,view_booking
+view my bookings,view_booking
+show my reservation,view_booking
+see my reservations,view_booking
+check my booking,view_booking
+display my hotel bookings,view_booking
+what are my bookings,view_booking
+cancel my hotel booking,cancel
+please cancel my hotel booking,cancel
+I want to cancel my hotel booking,cancel
+cancel my reservation,cancel
+please cancel my reservation,cancel
+I need to cancel my reservation,cancel
+can you cancel my booking,cancel
+can you cancel my reservation,cancel
+cancel my room booking,cancel
+I don't want this booking,cancel
+I don't want my hotel reservation,cancel
+delete my reservation,cancel
+delete my hotel booking,cancel
+remove my booking,cancel
+I want to remove my booking,cancel
+cancel reservation for me,cancel
+I need to cancel a reservation,cancel
+how do I cancel my booking,cancel
+how can I cancel my hotel reservation,cancel
+I booked the wrong hotel,cancel
+I want to cancel a hotel,cancel
+cancel a hotel reservation,cancel
+cancel booking for me,cancel
+I need my booking cancelled,cancel
+show my hotel bookings,view_booking
+show my reservations,view_booking
+show my hotel reservations,view_booking
+what are my bookings,view_booking
+what are my hotel bookings,view_booking
+what reservations do I have,view_booking
+do I have any bookings,view_booking
+do I have any hotel bookings,view_booking
+do I have a reservation,view_booking
+check my bookings,view_booking
+check my reservations,view_booking
+view my bookings,view_booking
+view my reservations,view_booking
+list my bookings,view_booking
+list my reservations,view_booking
+display my bookings,view_booking
+display my reservations,view_booking
+my bookings,view_booking
+my reservations,view_booking
+booking history,view_booking
+reservation history,view_booking
+show booking history,view_booking
+show my booking history,view_booking
